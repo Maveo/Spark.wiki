@@ -32,3 +32,13 @@
 <kbd>/lvlsys blacklist {username}</kbd> - Blacklist a user from gaining xp <br>
 <kbd>/lvlsys whitelist {username}</kbd> - Remove a user from the blacklist
 
+<kbd>/setlvl {value}</kbd> - Set your own level to the specified value <br>
+<kbd>/setlvl {value} {username}</kbd> - Set another users level <br>
+
+<kbd>/settings</kbd> - Settings of Sparks backend <br>
+<kbd>/settings get</kbd> - Display all the avaliable settings and their currend values <br>
+<kbd>/settings get {setting name}</kbd> - Display the specified setting and it's value <br>
+<kbd>/settings set {setting name} {value}</kbd> - Change a settings value <br>
+<kbd>/settings reset {setting name}</kbd> - Reset a setting to it's default value <br>
+
+<kbd>/send {message}</kbd> - Let Spark send a message in the servers system channel
