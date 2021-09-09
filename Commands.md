@@ -1,6 +1,8 @@
 **A list of all the avaliable commands** <br>
 
 _All commands are avaliable to be used with Discords slash-command integration. Commands that contain usernames can handle [mentions](https://github.com/skillor/Spark/wiki/FAQ#mentions)_
+<br>
+<br>
 
 ## User Commands
 
