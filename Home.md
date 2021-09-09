@@ -16,8 +16,8 @@ Spark is currently being beta-tested on the [StudeGaming Discord Server](https:/
 * [**Commands**](https://github.com/skillor/Spark/wiki/Commands) <br>
 A list of all the avaliable commands
 
-* [**FAQ**](https://github.com/skillor/Spark/wiki/FAQ) <br>
-Frequently asked questions and miscellanious topics
+* [**Good to know**](https://github.com/skillor/Spark/wiki/Good-to-know) <br>
+Helpful information and miscellanious topics
 
 * [**Features**](https://github.com/skillor/Spark/wiki/FAQ) <br>
 All of Sparks features explained
