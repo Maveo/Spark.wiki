@@ -1,6 +1,4 @@
-### A list of all the avaliable commands
-<br>
-<br>
+### A list of all the avaliable command <br>
 
 ## User Commands
 
