@@ -1,6 +1,6 @@
 **A list of all the avaliable commands** <br>
 
-_All commands are avaliable to be used with Discords slash-command integration. Commands that contain usernames can handle [mentions](https://github.com/skillor/Spark/wiki/FAQ#mentions)_
+_All commands are avaliable to be used with Discords slash-command integration. Commands that contain usernames can handle [mentions](https://github.com/skillor/Spark/wiki/Good-to-know#mentions)_
 <br>
 <br>
 
@@ -50,7 +50,7 @@ _All commands are avaliable to be used with Discords slash-command integration. 
 <kbd>/info</kbd> - Get detailed information about yourself <br>
 <kbd>/info {username}</kbd> - Get detailed information about another user
 
-<kbd>/send {message}</kbd> - Let Spark send a message in the servers [system channel](https://github.com/skillor/Spark/wiki/FAQ#server-system-channel) <br>
+<kbd>/send {message}</kbd> - Let Spark send a message in the servers [system channel](https://github.com/skillor/Spark/wiki/Good-to-know#server-system-channel) <br>
 <kbd>/send {channel_id} {message}</kbd> - Let Spark send a message in any text-channel
 
 <kbd>/clear {number of messages}</kbd> - Clear the last few messages of a text-channel <br>
