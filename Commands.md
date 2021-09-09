@@ -1,1 +1,1 @@
-Welcome to the Spark wiki!
+A list of all the avaliable commands
