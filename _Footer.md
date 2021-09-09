@@ -1,1 +1,1 @@
-TESTESTEST
+<kbd>/coinflip</kbd>
