@@ -9,7 +9,7 @@ A servers system channel can be configured in the server settings under _`Overvi
 
 ***
 
-### Message_IDs, Role_IDs, Channel_IDs, etc.
+### IDs
 
 Almost every object on a server is equipped with a unique identifier code called ID. To access these IDs you have to enable the Developer Mode in your client settings.
 <br>
