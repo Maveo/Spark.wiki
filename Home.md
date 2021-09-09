@@ -7,7 +7,9 @@ Spark is currently being beta-tested on the [StudeGaming Discord Server](https:/
 <br>
 <br>
 
+
 ***
+<br>
 
 ### Table of Contents
 
@@ -16,3 +18,32 @@ A list of all the avaliable commands
 
 * [**FAQ**](https://github.com/skillor/Spark/wiki/FAQ) <br>
 Frequently asked questions and miscellanious topics
+
+* [**Features**](https://github.com/skillor/Spark/wiki/FAQ) <br>
+All of Sparks features explained
+<br>
+<br>
+
+
+***
+<br>
+<br>
+
+### Features
+
+_Spark has an evergrowing utility set with numerous advanced features:_
+
+ - #### Level System
+	The level system tracks users voice-channel and chat activity on the server and rewards them with XP, which enables users to get levels. Server admins are then able to create ranks on certain level targets using the <kbd>/lvlsys set {level target} {role-id}</kbd> command and assign roles, that will  automatically be given to users hitting the stated level target (rank). All parameters like the rate at which users gain XP can be edited in the source code. Furthermore admins can change users levels and XP-multipliers, aswell as blacklisting users from gaining XP using <kbd>/lvlsys</kbd> chat commands.
+
+ - #### Promotion Codes
+    Users have to ability to provide new users with a promo code, which rewards the new user with a configurable level headstart and to old user with a temporary configurable xp-multiplier
+
+ - #### Custom Bot Responses
+	When a user attempts to use a command without the permission to do so, the bot will deny the interaction and jokingly inform the user with one of 13 different custom text messages. The same will happen when a user executes an unknown command.
+
+ - #### Advanced Command Interaction
+	Spark is able to communicate trough Discords slash command integration, which offers a more polished user experience and will help to keep your chat cleaner. Additionally Spark can handle user related commands with @mentions.
+
+ - #### Custom Image Generation (ImageStack)
+	The Bot is equiped with [ImageStack](https://github.com/skillor/imagestack-python "ImageStacks Git Repository") (a custom image generator), which will create custom levelup, rankup, leaderboard and profile-card images. All images can be designed using ImageStack Code.
