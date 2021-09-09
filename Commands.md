@@ -43,4 +43,4 @@
 <kbd>/settings set {setting name} {value}</kbd> - Change a settings value <br>
 <kbd>/settings reset {setting name}</kbd> - Reset a setting to it's default value <br>
 
-<kbd>/send {message}</kbd> - Let Spark send a message in the servers system channel
+<kbd>/send {message}</kbd> - Let Spark send a message in the servers [system channel](https://github.com/skillor/Spark/wiki/FAQ#server-system-channel)
