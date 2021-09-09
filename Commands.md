@@ -43,4 +43,20 @@
 <kbd>/settings set {setting name} {value}</kbd> - Change a settings value <br>
 <kbd>/settings reset {setting name}</kbd> - Reset a setting to it's default value <br>
 
-<kbd>/send {message}</kbd> - Let Spark send a message in the servers [system channel](https://github.com/skillor/Spark/wiki/FAQ#server-system-channel)
+<kbd>/send {message}</kbd> - Let Spark send a message in the servers [system channel](https://github.com/skillor/Spark/wiki/FAQ#server-system-channel) <br>
+<kbd>/send {channel_id} {message}</kbd> - Let Spark send a message in any text-channel
+
+<kbd>/clear {number of messages}</kbd> - Clear the last few messages of a text-channel <br>
+<kbd>/clear all</kbd> - Clear every message in a text-channel
+
+<kbd>/ranking-all</kbd> - Posts all profile cards of all server members
+
+<kbd>/info</kbd> - Get detailed information about yourself <br>
+<kbd>/info {username}</kbd> - Get detailed information about another user
+
+<kbd>/reaction</kbd> - Configure custom respondes for specific trigger words <br>
+<kbd>/reaction get</kbd> - Show all active reactions <br>
+<kbd>/reaction add {trigger} {reaction}</kbd> - Add a new reaction <br>
+<kbd>/reaction remove {trigger}</kbd> - Remove a reaction <br>
+
+<kbd>/mreact</kbd>
