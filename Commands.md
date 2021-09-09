@@ -19,7 +19,7 @@
 <kbd>/boost</kbd> - See which user you are boosting and who is boosting you <br>
 <kbd>/boost {username}</kbd> - Boost this user
 
-<kbd>/promo</kbd> - Get your own promo code via private messages from Spark
+<kbd>/promo</kbd> - Get your own promo code via direct messages from Spark
 <br>
 <br>
 <br>
@@ -43,6 +43,9 @@
 <kbd>/settings set {setting name} {value}</kbd> - Change a settings value <br>
 <kbd>/settings reset {setting name}</kbd> - Reset a setting to it's default value <br>
 
+<kbd>/info</kbd> - Get detailed information about yourself <br>
+<kbd>/info {username}</kbd> - Get detailed information about another user
+
 <kbd>/send {message}</kbd> - Let Spark send a message in the servers [system channel](https://github.com/skillor/Spark/wiki/FAQ#server-system-channel) <br>
 <kbd>/send {channel_id} {message}</kbd> - Let Spark send a message in any text-channel
 
@@ -51,12 +54,16 @@
 
 <kbd>/ranking-all</kbd> - Posts all profile cards of all server members
 
-<kbd>/info</kbd> - Get detailed information about yourself <br>
-<kbd>/info {username}</kbd> - Get detailed information about another user
-
 <kbd>/reaction</kbd> - Configure custom respondes for specific trigger words <br>
 <kbd>/reaction get</kbd> - Show all active reactions <br>
 <kbd>/reaction add {trigger} {reaction}</kbd> - Add a new reaction <br>
 <kbd>/reaction remove {trigger}</kbd> - Remove a reaction <br>
 
-<kbd>/mreact</kbd>
+<kbd>/mreact</kbd> - Let the bot perform certain actions on message reactions <br>
+<kbd>/mreact get</kbd> - Show all message reactions <br>
+<kbd>/mreact add</kbd> - Show more information on how to setup a message reaction <br>
+<kbd>/mreact add {message_id} {reaction_emoji}</kbd> - Just add an emoji as a reaction to an existing message <br>
+<kbd>/mreact add {message_id} {reaction_emoji} add-role {role_id}</kbd> - On message reaction give users a role. The user can't undo this action <br>
+<kbd>/mreact add {message_id} {reaction_emoji} trigger-role {role_id}</kbd> - On message reaction give users a role. By removing their reaction users will loose the specified role <br>
+<kbd>/mreact add {message_id} {reaction_emoji} dm {dm_conten}</kbd> - On message reaction send users a direct message <br>
+<kbd>/mreact remove {message_id} {reaction_emoji}</kbd> - Remove a message reaction <br>
