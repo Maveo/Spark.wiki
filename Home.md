@@ -19,7 +19,7 @@ A list of all the avaliable commands
 * [**Good to know**](https://github.com/Maveo/Spark/wiki/Good-to-know) <br>
 Helpful information and miscellanious topics
 
-* [**Features**](https://github.com/Maveo/Spark/wiki/FAQ) <br>
+* [**Features**](https://github.com/Maveo/Spark/wiki#features) <br>
 All of Sparks features explained
 <br>
 <br>
