@@ -45,5 +45,5 @@ _Spark has an evergrowing utility set with numerous advanced features:_
  - #### Advanced Command Interaction
 	Spark is able to communicate trough Discords slash command integration, which offers a more polished user experience and will help to keep your chat cleaner. Additionally Spark can handle user related commands with @mentions.
 
- - #### Custom Image Generation (ImageStack)
-	The Bot is equiped with [ImageStack](https://github.com/skillor/imagestack-python "ImageStacks Git Repository") (a custom image generator), which will create custom levelup, rankup, leaderboard and profile-card images. All images can be designed using ImageStack Code.
+ - #### Custom Image Generation (ImageStack-SVG)
+	The Bot is equiped with [ImageStack-SVG](https://github.com/skillor/imagestack-svg-python "ImageStack-SVG Git Repository") (a custom image generator), which will create custom levelup, rankup, leaderboard and profile-card images. All images can be designed using ImageStack Code.
